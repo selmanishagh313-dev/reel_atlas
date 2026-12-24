@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111827">
+    <title>REEL ATLAS | اكتشف عالم الترفيه</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#" class="logo">REEL <span>ATLAS</span></a>
+
+        <nav class="main-nav">
+            <a href="#home">الرئيسية</a>
+            <a href="#movies">الأفلام</a>
+            <a href="#series">المسلسلات</a>
+            <a href="#shows">البرامج</a>
+        </nav>
+
+        <button id="theme-toggle" aria-label="تغيير المظهر">
+            ◐
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <p class="eyebrow">عالم الترفيه بين يديك</p>
+            <h1>اكتشف قصتك القادمة.</h1>
+            <p class="hero-description">
+                استكشف الأفلام والمسلسلات والبرامج،
+                واعثر على ما يستحق المشاهدة.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="search"
+                    placeholder="ابحث عن فيلم أو مسلسل أو برنامج..."
+                    aria-label="البحث عن محتوى"
+                >
+                <button type="button">بحث</button>
+            </div>
+        </section>
+
+        <section class="content-section" id="movies">
+            <div class="section-heading">
+                <h2>أفلام تستحق الاكتشاف</h2>
+                <a href="#">عرض الكل</a>
+            </div>
+
+            <div class="empty-state">
+                <p>سيظهر هنا عالم الأفلام قريباً.</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="series">
+            <div class="section-heading">
+                <h2>مسلسلات</h2>
+                <a href="#">عرض الكل</a>
+            </div>
+
+            <div class="empty-state">
+                <p>اكتشف مسلسلاتك القادمة هنا.</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="shows">
+            <div class="section-heading">
+                <h2>برامج تلفزيونية</h2>
+                <a href="#">عرض الكل</a>
+            </div>
+
+            <div class="empty-state">
+                <p>مساحة مخصصة للبرامج التلفزيونية.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>REEL ATLAS © 2026 — بوابتك لاكتشاف عالم الترفيه.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
