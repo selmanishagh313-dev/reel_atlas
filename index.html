@@ -34,14 +34,16 @@
                 واعثر على ما يستحق المشاهدة.
             </p>
 
-            <div class="search-box">
+            <form class="search-box" id="search-form">
                 <input
-                    type="search"
+                    type="search" id="search-input" required
                     placeholder="ابحث عن فيلم أو مسلسل أو برنامج..."
                     aria-label="البحث عن محتوى"
                 >
-                <button type="button">بحث</button>
-            </div>
+                <button type="submit">بحث</button>
+            </form>
+
+            <div id="search-results"></div>
         </section>
 
         <section class="content-section" id="movies">
@@ -82,7 +84,7 @@
         <p>REEL ATLAS © 2026 — بوابتك لاكتشاف عالم الترفيه.</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="movies.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
-
